@@ -122,6 +122,15 @@
   }
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -197,6 +206,8 @@
 <h2>About The West Prescott Historic District</h2>
 <p>The West Prescott Historic District is a National Register district on the hill that rises north from Aspen Creek. The City of Prescott's preservation guide for the district describes it as generally bounded by the rear property lines along both sides of Park Avenue and Country Club Drive, with Gurley Street to the north and Copper Basin Road to the south. It covers 109 parcels across portions of 15 blocks.</p>
 <p>The same guide counts 79 contributing buildings and 30 noncontributing ones, plus 16 cast-iron street lamps that are separately listed on the National Register. Construction runs from around the turn of the twentieth century through the 1930s, and the City says the district was almost fully developed by 1939. Styles include Queen Anne, Stick, and Shingle homes, Craftsman bungalows, and Period Revival houses such as Mission, Gothic, and Tudor designs.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14807419332">Call (480) 741-9332</a></section>
 <h2>What The City Says About Work In This District</h2>
 <p>This is a National Register district only. The City's guide states that projects here are not subject to review by the Prescott Preservation Commission, though the Commission's input is encouraged and owners are invited to talk with the City's preservation specialist. That is different from the City's local districts, where the Commission reviews exterior work that needs a building permit. The guide also recommends keeping air conditioning units, skylights, and other utilities off roofs that are visible from the street.</p>
 <p>Permits are a separate question from preservation review. The City of Prescott's 2026 list of what needs a permit says a water heater replacement needs a permit, while replacing a plumbing fixture does not. It also lists moving or replacing a water or sewer line as permit work. The preservation guide does not address interior plumbing, so confirm anything unusual with the City's Building Division before work starts.</p>

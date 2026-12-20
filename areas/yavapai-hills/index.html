@@ -122,6 +122,15 @@
   }
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -196,6 +205,8 @@
 <article>
 <h2>Where Yavapai Hills Is</h2>
 <p>Yavapai Hills sits on the east side of Prescott off State Route 69, with Yavapai Hills Drive, Sunrise Boulevard, and Sharp Shooter Way among its streets. A local real estate guide puts downtown about five miles away and describes the neighborhood as first developed in the 1970s and added to in later decades, with roughly 740 homes in a mix of single-family houses, townhouses, and a few condos. Those are real estate figures rather than official counts, so treat them as a rough picture.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14807419332">Call (480) 741-9332</a></section>
 <h2>The City's Yavapai Hills Lift Station Project</h2>
 <p>The City of Prescott owns a Yavapai Hills Lift Station at 5101 Cactus Place. According to the City's construction drawings (capital project 2105-004, dated February 2024, funded through Arizona's Water Infrastructure Finance Authority), the existing station is to be replaced. The plans include new wet wells and pumps, a standby generator, and temporary bypass lines to keep sewage flowing during the work.</p>
 <p>The drawings do not say which streets the station serves, and we do not know the project schedule, so contact the City's utility for current status. It is a useful reminder that a sewer system has public parts and private parts, and a backup can start in either.</p>

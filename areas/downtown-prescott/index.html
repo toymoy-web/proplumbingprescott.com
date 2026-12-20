@@ -122,6 +122,15 @@
   }
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -197,6 +206,8 @@
 <h2>What This District Is</h2>
 <p>Downtown Prescott's historic core is the Courthouse Plaza Historic District, which the National Park Service lists on the National Register of Historic Places, published in December 1978. The NPS describes it as a district of commerce, architecture, and government with Late Victorian buildings, roughly bounded by Gurley, Montezuma, Cortez, and Goodwin Streets. Whiskey Row runs along Montezuma Street on the west side of the plaza.</p>
 <p>This is mostly a commercial and civic area rather than a residential neighborhood, which is why this page speaks to building owners, tenants, and managers. If you are looking for plumbing in a historic home, see our pages for the East Prescott and West Prescott historic districts.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14807419332">Call (480) 741-9332</a></section>
 <h2>Why The Buildings Look The Way They Do</h2>
 <p>According to the Sharlot Hall Museum, a fire in 1900 swept Whiskey Row and the blocks around it, and they were rebuilt in brick or stone. A building that has been rebuilt and remodeled over more than a century can hold plumbing from several periods, so we trace lines before proposing repairs rather than assuming what is behind a wall.</p>
 <h2>Commercial Plumbing For Older Masonry Buildings</h2>
